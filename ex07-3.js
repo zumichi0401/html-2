@@ -8,6 +8,4 @@ function bmi() {
 
     y = Number(y);
 
-    alert(y / (x * x));
-
-}
+    alert(y / (x * x));}
