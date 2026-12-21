@@ -1,11 +1,13 @@
 function bmi() {
 
-    var x = document.getElementById('input1').value;
+    var weight = document.getElementById('input1').value;
+    var height = document.getElementById('input2').value;
 
-    var y = document.getElementById('input2').value;
+    weight = Number(weight);
+    height = Number(height) / 100;
 
-    x = Number(x) / 100;
+    var result = weight / (height * height);
 
-    y = Number(y);
+    alert("BMIは" + result.toFixed(2) + "です。");
 
-    alert(y / (x * x));}
+}
